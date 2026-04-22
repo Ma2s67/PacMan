@@ -1,0 +1,8 @@
+LARGEUR = 600
+HAUTEUR = 600
+CASE = 30
+NOIR = (0, 0, 0)
+JAUNE = (255, 255, 0)
+BLEU = (0, 0, 255)
+BLANC = (255, 255, 255)
+ROUGE = (255, 0, 0)
